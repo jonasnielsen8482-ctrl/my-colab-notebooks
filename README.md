@@ -11,5 +11,3 @@ This repository hosts Jupyter Notebooks optimized for Google Colab. These notebo
 - **Zero Setup:** Run directly in your browser using Google Colab's free GPU/TPU resources.
 - **Reproducible Research:** All dependencies and code are version-controlled.
 - **Fast Indexing:** Linked directly from GitHub to improve discoverability on Google and within the Colab ecosystem.
-
-## 📂 Repository Structure
